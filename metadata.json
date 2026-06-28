@@ -1,0 +1,8 @@
+{
+  "name": "Data Warehouse Architecture",
+  "description": "A centralized data warehouse system for school administration with automatic hierarchical data aggregation and a bento grid dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
